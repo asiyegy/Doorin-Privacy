@@ -16,7 +16,7 @@ Please note that the Application utilizes third-party services that have their o
 
 **Doorin Pro subscription**
 
-*   The Application is free to download. You can look around inside every drawing for free. A limited number of drawings of your choice, some of the pens and some of the colors are free to use. The Application shows what is free, and the Service Provider may change it for the future.
+*   The Application is free to download. A limited number of drawings of your choice, some of the pens and some of the colors are free to use. The Application shows what is free, and the Service Provider may change it for the future.
 *   Doorin Pro is an auto-renewing subscription, paid by the week or by the month. It opens every drawing, including the ones added while your subscription is active, and all pens and color moods.
 *   The price is shown in the Application before you buy, in the currency of your App Store account. Payment is charged to your Apple Account when you confirm the purchase.
 *   The subscription renews automatically unless you cancel at least 24 hours before the end of the current period. Your account is charged for the renewal within 24 hours before the end of the current period.
