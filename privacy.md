@@ -18,7 +18,6 @@ The Application collects information when you download and use it. This informat
 *   Device data, such as the model, the version of the operating system, the language, the region and the Internet Protocol (IP) address
 *   Crash reports and diagnostic data
 *   A push notification token, if you allow notifications
-*   Your purchase history in the Application (which subscription is active and until when). Payments are handled by Apple. The Service Provider never receives your card details.
 
 This information is used to run the Application, to deliver drawings, to manage subscriptions, to find errors, to understand which drawings people enjoy and to improve the Application.
 
